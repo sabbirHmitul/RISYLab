@@ -33,8 +33,8 @@ const researchAchievements: (NewsItem & { imageFit?: 'cover' | 'contain' })[] = 
     title: 'Prediction Algorithm for Climate & Hydrology in Bangladesh',
     excerpt:
       'We are analyzing hydrology and developing machine learning models for advanced hydrological prediction across Bangladesh.',
-    date: 'Jun, 2025',
-    category: 'Ongoing Project',
+    date: 'Feb, 2027',
+    category: 'Upcoming Project',
     imageUrl: hydrologyMapImg,
     imageFit: 'contain', // show the whole map, no cropping
     link: '#',

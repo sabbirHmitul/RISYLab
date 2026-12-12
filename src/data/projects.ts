@@ -29,16 +29,6 @@ export const projectsData: Project[] = [
     section: 'Polymer & Bio-materials',
   },
   {
-    id: 'proj-air-quality',
-    title: 'Air Quality & Health Risk',
-    description:
-      "A machine learning-based air-quality framework integrating satellite, pollutant, and climatic data to predict PM2.5 concentrations and identify priority health-risk zones in Gazipur's SME industrial areas. The approach supports targeted air-quality monitoring, worker protection, healthcare planning, and cleaner industrial policy.",
-    keyNotes: ['Satellite Data', 'Machine Learning', 'Spatial Downscaling', 'Health-Risk Zoning'],
-    imageUrls: ['', ''], // photos to be uploaded,
-    teamLead: 'Prottay Mazumder',
-    section: 'Water & Air Solution',
-  },
-  {
     id: 'proj-3',
     title: 'Hill Tack Drinking Water Solution',
     description:
