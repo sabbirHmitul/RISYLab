@@ -166,7 +166,7 @@ export const teamData: TeamMember[] = [
     id: 'practitioner-2',
     name: 'A. R. M Biazid',
     role: 'Undergraduate Student',
-    affiliation: 'Chemistry (Titumir College)',
+    affiliation: 'Chemistry (Dhaka Central University)',
     specialization: ['Chemistry'],
     imageUrl: biazidImage,
     linkedinUrl: 'https://www.linkedin.com/in/a-r-m-biazid-679633259',
